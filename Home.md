@@ -1,3 +1,7 @@
 # Esta es una wiki
 
-Hola mundo
+Este es el cronograma
+
+![Cronograma](https://raw.githubusercontent.com/objetos15161/Index/master/Imagenes/cronograma.png)
+
+de actividades
